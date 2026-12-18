@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical 3 – Contact Form, Product Table, Favicon and Meta Tags – HTML practical file of Navdeep Singh.">
+  <title>Practical 3 – Contact Form, Product Table, Favicon and Meta Tags</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><img src="assets/img/logo.svg" alt="College logo"> HTML Practical File</div>
+      <div class="who">Navdeep Singh &nbsp;|&nbsp; Roll No. 2610998608</div>
+      <a class="btn light" href="index.html">&larr; Back to Home</a>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <span class="tag">Lab 7–10 &middot; CO2</span>
+    <h1>Practical 3 – Contact Form, Product Table, Favicon and Meta Tags</h1>
+    <p class="lab">Student: Navdeep Singh &nbsp;|&nbsp; Roll Number: 2610998608</p>
+  </div>
+
+  <main class="content">
+
+    <section class="box">
+      <h2>Aim / Requirements</h2>
+      <ol>
+        <li>Design a contact form that includes a variety of input elements such as text fields, radio buttons, checkboxes, dropdown selections, and a text area.</li>
+        <li>Construct a product listing section using an HTML table, incorporating borders, cell spacing, and alignment features for proper layout.</li>
+        <li>Enhance the webpage with a favicon and appropriate meta tags to improve SEO and user experience.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn" href="output/practical3.html" target="_blank" rel="noopener">Open Output in New Tab</a>
+        <a class="btn outline" href="#output">View Output Below</a>
+        <a class="btn outline" href="index.html">Back to Home</a>
+      </div>
+    </section>
+
+    <h2 class="section-title">Source Code</h2>
+    <p class="note" style="margin-top:-8px;">Save the code as an <code>.html</code> file and open it in any web browser.</p>
+
+    <section class="code-block" id="code-0-block">
+      <div class="code-bar">
+        <span class="file">output/practical3.html</span>
+        <span class="tools">
+          <a href="output/practical3.html" download>Download</a>
+          <button type="button" data-copy-target="code-0">Copy code</button>
+        </span>
+      </div>
+<pre class="code"><code id="code-0"><span class="line"><span class="tok-doc">&lt;!DOCTYPE html&gt;</span>
+</span><span class="line"><span class="tok-tag">&lt;html</span> <span class="tok-attr">lang</span>=<span class="tok-str">"en"</span><span class="tok-tag">&gt;</span>
+</span><span class="line"><span class="tok-tag">&lt;head</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-com">&lt;!-- ===== Meta tags for SEO and user experience ===== --&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">charset</span>=<span class="tok-str">"UTF-8"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"viewport"</span> <span class="tok-attr">content</span>=<span class="tok-str">"width=device-width, initial-scale=1.0"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"description"</span> <span class="tok-attr">content</span>=<span class="tok-str">"Contact form and product listing table built with HTML5 form elements and table features."</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"keywords"</span> <span class="tok-attr">content</span>=<span class="tok-str">"HTML, contact form, product table, favicon, meta tags"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"author"</span> <span class="tok-attr">content</span>=<span class="tok-str">"Navdeep Singh"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"robots"</span> <span class="tok-attr">content</span>=<span class="tok-str">"index, follow"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"theme-color"</span> <span class="tok-attr">content</span>=<span class="tok-str">"#12284c"</span><span class="tok-tag">&gt;</span>
+</span><span class="line">
+</span><span class="line">  <span class="tok-tag">&lt;title</span><span class="tok-tag">&gt;</span>Practical 3 – Contact Form, Product Table, Favicon and Meta Tags<span class="tok-tag">&lt;/title</span><span class="tok-tag">&gt;</span>
+</span><span class="line">
+</span><span class="line">  <span class="tok-com">&lt;!-- ===== Favicon (small icon shown in the browser tab) ===== --&gt;</span>
+</span><span class="line">  <span class="tok-tag">&lt;link</span> <span class="tok-attr">rel</span>=<span class="tok-str">"icon"</span> <span class="tok-attr">type</span>=<span class="tok-str">"image/svg+xml"</span> <span class="tok-attr">href</span>=<span class="tok-str">"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64
